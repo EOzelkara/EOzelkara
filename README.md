@@ -4,7 +4,7 @@ Hi, I'm Efe. I build desktop applications with Python, with a focus on tools tha
 
 ## Featured project
 
-### not. Jarvis
+### [not. Jarvis (Efe-Not-Ultimate)](https://github.com/EOzelkara/Efe-Not-Ultimate)
 
 A Turkish-language desktop workspace that combines notes, a kanban board, a calendar, habit tracking and personal finance in one window. Data stays on your computer in a local SQLite database.
 
@@ -12,7 +12,7 @@ A Turkish-language desktop workspace that combines notes, a kanban board, a cale
 - Bar, pie, doughnut and line charts drawn on a canvas, without a charting library
 - Text-to-speech for notes, plus a Pomodoro timer
 
-<img src="./assets/not-jarvis.png" alt="not. Jarvis notes screen" width="100%">
+<a href="https://github.com/EOzelkara/Efe-Not-Ultimate"><img src="./assets/not-jarvis.png" alt="not. Jarvis notes screen" width="100%"></a>
 
 ## Tools I use
 
