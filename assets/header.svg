@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
   <title id="t">Efe</title>
-  <desc id="d">Python and desktop applications</desc>
+  <desc id="d">Desktop apps, Minecraft tools and animation</desc>
   <rect width="1200" height="260" rx="16" fill="#10231f"/>
   <g fill="#a8dc76">
     <rect x="952" y="58" width="144" height="24"/>
@@ -10,5 +10,5 @@
     <rect x="1072" y="130" width="24" height="72"/>
   </g>
   <text x="72" y="138" fill="#f4f7f2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="84" font-weight="700">Efe</text>
-  <text x="76" y="190" fill="#b9cbbf" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30">Python and desktop applications</text>
+  <text x="76" y="190" fill="#b9cbbf" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30">Desktop apps, Minecraft tools and animation</text>
 </svg>
